@@ -1,5 +1,5 @@
-// Krystal Mendoza - Assignment#1
-#include <iostream> // st
+// Krystal Mendoza - Assignment#3
+#include <iostream> // start of the code
 using namespace std; // Allows us to use cout and cin with out std::
 
 int main() // starts the main function where the program runs
